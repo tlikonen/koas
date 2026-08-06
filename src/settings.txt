@@ -28,5 +28,4 @@ taulukot=
 
     Ohjelman taulukoiden ulkoasu tai tyyli oletuksena. Tämän voi muuttaa
     väliaikaisesti komentorivivalitsimella tai vuorovaikutteisessa tilassa.
-    Sopivia arvoja ovat ”unicode”, ”unicode-avoin”, ”ascii”, ”ascii-avoin”,
-    ”emacs”, ”tab” ja ”latex”.
+    Katso sopivat arvot esimerkiksi komentorivivalitsimien ohjeista.
